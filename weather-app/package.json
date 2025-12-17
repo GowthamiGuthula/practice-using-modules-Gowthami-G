@@ -1,0 +1,27 @@
+{
+  "name": "weather-app",
+  "version": "1.0.0",
+  "description": "simple CLI-based weather app that uses an external module to fetch and display data",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GowthamiGuthula/practice-using-modules-Gowthami-G.git"
+  },
+  "keywords": [
+    "weather",
+    "app"
+  ],
+  "author": "Gowthami",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GowthamiGuthula/practice-using-modules-Gowthami-G/issues"
+  },
+  "homepage": "https://github.com/GowthamiGuthula/practice-using-modules-Gowthami-G#readme",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "yargs": "^18.0.0"
+  }
+}
